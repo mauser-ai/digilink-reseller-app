@@ -1,0 +1,22 @@
+# Credentials
+api/config.php
+
+# PHP
+api/vendor/
+api/uploads/
+
+# Flutter/Dart
+digilink_reseller/build/
+digilink_reseller/.dart_tool/
+digilink_reseller/.flutter-plugins
+digilink_reseller/.flutter-plugins-dependencies
+digilink_reseller/.packages
+digilink_reseller/pubspec.lock
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.iml
